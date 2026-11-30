@@ -1,4 +1,4 @@
-Último respaldo: 2026-11-26 07:56 (hora de Ecuador)
+Último respaldo: 2026-11-30 09:05 (hora de Ecuador)
 alcantarillas: 3473 filas
 reporte_diario: 464 filas
 fotos_alcantarillas: 1052 filas
